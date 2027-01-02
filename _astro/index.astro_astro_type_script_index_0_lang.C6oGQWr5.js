@@ -1,0 +1,1 @@
+import{n as e,t}from"./langChoice.CnENuWBm.js";var n=t();n!==null&&window.location.replace(`/${n}/`),e();

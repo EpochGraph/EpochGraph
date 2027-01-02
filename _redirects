@@ -1,0 +1,28 @@
+# 転送（Issue #374）。/ は、言語を選ぶページを出すので転送しない（Issue #1145）
+# Issue #1015: 2006年までの店なので盛岡史の第9期から外した「ダイエー盛岡青山店」の旧記事URLを、第9期のページへ転送。
+/ja/morioka/9th-period/L0105/ /ja/morioka/9th-period/ 301
+/ja/morioka/9th-period/L0105 /ja/morioka/9th-period/ 301
+# Issue #1015: マリオスと同じ建物なので第9期から外した「盛岡地域交流センター」の旧記事URLを、マリオスの記事へ転送。
+/ja/morioka/9th-period/L0086/ /ja/morioka/9th-period/Q6743807/ 301
+/ja/morioka/9th-period/L0086 /ja/morioka/9th-period/Q6743807/ 301
+
+# Issue #1015: 一般公開の期から無くなった独自の項目のページを転送する。
+# 確認用のサイトには第1〜7期の図があり、このページが残るので、一般公開だけに入れる。
+# この項目が出る期（盛岡史の第1〜7期）を一般公開するときは、転送がページより優先されるので、その項目の行を消す。
+# ダイエー盛岡青山店 → 盛岡史の第9期
+/ja/items/L0105/ /ja/morioka/9th-period/ 301
+/ja/items/L0105 /ja/morioka/9th-period/ 301
+# 盛岡地域交流センター → 同じ建物のマリオス
+/ja/items/L0086/ /ja/morioka/9th-period/Q6743807/ 301
+/ja/items/L0086 /ja/morioka/9th-period/Q6743807/ 301
+
+# Issue #1095: 旧盛岡ICの独自項目 → 同じ施設の第8期記事
+/ja/items/L0081/ /ja/morioka/8th-period/Q11581337/ 301
+/ja/items/L0081 /ja/morioka/8th-period/Q11581337/ 301
+
+# Issue #1097: 小栗忠順史の第3期の岩鼻県の旧記事URLを、新しいQIDのURLへ転送（確認用と同じ）。
+/ja/oguri-tadamasa/3rd-period/Q129499/ /ja/oguri-tadamasa/3rd-period/Q11475714/ 301
+/ja/oguri-tadamasa/3rd-period/Q129499 /ja/oguri-tadamasa/3rd-period/Q11475714/ 301
+# Issue #1097: 第2期から外した官軍の旧記事URLを、第3期の記事へ転送（確認用と同じ）。
+/ja/oguri-tadamasa/2nd-period/Q10809959/ /ja/oguri-tadamasa/3rd-period/Q10809959/ 301
+/ja/oguri-tadamasa/2nd-period/Q10809959 /ja/oguri-tadamasa/3rd-period/Q10809959/ 301

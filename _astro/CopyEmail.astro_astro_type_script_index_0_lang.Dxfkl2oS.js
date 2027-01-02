@@ -1,0 +1,1 @@
+var e=document.querySelector(`#copy-email`),t=document.getElementById(`copy-email-status`);e&&t&&(e.hidden=!1,e.addEventListener(`click`,async()=>{try{await navigator.clipboard.writeText(e.dataset.email??``),t.textContent=e.dataset.done??``}catch{t.textContent=e.dataset.failed??``}}));
